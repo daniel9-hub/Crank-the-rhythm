@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dk37ol5l6ajjr"]
+
+[ext_resource type="AudioStream" uid="uid://md5s47r3nmeg" path="res://music/Azazal - Scratch.mp3" id="1_3hls8"]
+
+[node name="level1" type="Node2D" unique_id=375939955]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1130126641]
+stream = ExtResource("1_3hls8")
+autoplay = true
